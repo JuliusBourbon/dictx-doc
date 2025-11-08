@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dictionary API</title>
+    <link rel="stylesheet" href="style.css"> </head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Dictx-API</h1>
+            <p class="tagline">A simple multi language dictionary API for your applications.</p>
+        </div>
+    </header>
+
+    <main>
+        <section id="introduction" class="container">
+            <h2>What is Dictx?</h2>
+            <p>Well, it’s basically just another name for <b>“Dictionary”</b>. Since the domain name <span style="font-style: italic;">dictionary</span> was already taken and I couldn’t find anything that fit better, I decided to go with <b>Dictx instead</b>.</p>
+            <p>Dictx gives you a wide collection of words from multiple languages..</p>
+            <a href="#how-to-use" class="btn primary">Get Started</a>
+            <a href="#endpoints" class="btn secondary">View Endpoints</a>
+        </section>
+
+        <section id="how-to-use" class="container">
+            <h2>How to Use It</h2>
+            <p>Using the Dictx-API is as simple as making an HTTP GET request to our endpoints. No API key is required for basic usage.</p>
+            <h3>Base URL</h3>
+            <p class="code-block">
+                <span>https://dictx-api.vercel.app</span>
+            </p>
+            <h3>Example Request (Get Definition)</h3>
+            <p class="code-block">
+                <span>GET https://dictx-api.vercel.app/api/{language}</span>
+            </p>
+            <p>This will return a JSON object containing word list. Replace {language} with your preferred language (Currently only supports en, id, jp, it, de, and fr).</p>
+            <p>For example https://dictx-api.vercel.app/api/en-words</p>
+        </section>
+
+        <section id="endpoints" class="container">
+            <h2>Available Endpoints</h2>
+            <div class="endpoint-card">
+                <h3>GET /api/en-words</h3>
+                <p>Retrieves English Word list.</p>
+                <p><strong>Example:</strong> <a href="https://dictx-api.vercel.app/api/en-words" target="_blank">`/api/en-words`</a></p>
+                <pre class="code-block-large"><code>{"words":["a","aa","aaa","aah","aahed","aahing","aahs","aal","aalii","aaliis","aals","aam","aani","aardvark","aardvarks","aardwolf","aardwolves","aargh","aaron","aaronic","aaronical","aaronite","aaronitic","aarrgh","aarrghh","aaru","aas","aasvogel","aasvogels","ab","aba","ababdeh","ababua","abac","abaca","abacay","abacas","abacate","abacaxi","abaci","abacinate","abacination","abacisci","abaciscus","abacist","aback","abacli","abacot","abacterial","abactinal","abactinally","abaction","abactor","abaculi","abaculus","abacus","abacuses","abada","abaddon","abadejo","abadengo","abadia","abadite","abaff","abaft","abay","abayah","abaisance","abaised","abaiser","abaisse","abaissed","abaka","abakas","abalation","abalienate","abalienated","abalienating","abalienation","abalone","abalones","abama","abamp","abampere","abamperes","abamps","aband","abandon","abandonable","abandoned","abandonedly","abandonee","abandoner","abandoners","abandoning","abandonment","abandonments","abandons","abandum","abanet","abanga","abanic","abannition","abantes","abapical","abaptiston","abaptistum","abarambo"...</code></pre>
+            </div>
+
+            <div class="endpoint-card">
+                <h3>GET /api/id-words</h3>
+                <p>Retrieves Indonesia Word list.</p>
+                <p><strong>Example:</strong> <a href="https://dictx-api.vercel.app/api/id-words" target="_blank">`/api/id-words`</a></p>
+                <pre class="code-block-large"><code>{"words":["a","ab","aba","aba-aba","abad","abadi","abadiah","abah","abah-abah","abai","abaimana","abaka","abaktinal","abakus","abal-abal","aban","abang","abangan","abangga","abar","abatoar","abau","abdas","abdi","abdikasi","abdomen","abdominal","abdu","abduksi","abduktor","abece","aben","aberasi","abet","abian","abid","abidin","abilah","abing","abiogenesis","abiosfer","abiotik","abis","abisal","abiseka","abiturien","abjad","abjadiah","ablasi","ablaut","ablepsia","abnormal","abnormalitas","abnus","aboi","abolisi","abon","abonemen","abong-abong","aborsi","abortif","abortiva","abortus","abrak","abrakadabra","abrar","abras","abrasi","abreaksi","abrek","abreviasi","abrikos"...</code></pre>
+            </div>
+
+            <div class="endpoint-card">
+                <h3>GET /api/jp-words</h3>
+                <p>Retrieves Japan Word list.</p>
+                <p><strong>Example:</strong> <a href="https://dictx-api.vercel.app/api/jp-words" target="_blank">`/api/jp-words`</a></p>
+                <pre class="code-block-large"><code>{"words":["no","ni","ha","te","wo","ga","da","ta","suru","to","masu","de","nai","iru","mo","aru",".","desu","「","」","koto","e","ka","o","a","t","naru","reru","kara","）","（","i","n","r","s","n","you","iu","u","nin","m","kono","toiu","omou","sono","l","teki","c","nen","nichi","！","h","watashi","mono","ya","ba","d","？","p","sore","u","mono","dekiru","kore","#","|","iu","b","S","y","kuru","gatsu","C","toshite","san","T","A","：","made","tai","g","w","nado","k","naka","P","rareru","o","ne","，","…","he","miru","tame","teru","M","sou","nippon","oru","ichi","node","iku","dake","nani","yo","I","jibun","shimau","nitsuite","R","hou","E","toki","D","nu","mondai","kangaeru","O","seru","mata","N","B","f","『","ima","』","miru","L","demo","yaru","wake","gozaru","tachi","tokoro","．","sa","ii","tte","mae","dai","tari","sei","iku","yori","soshite","kedo","dou","deru","jikan","kai","kaku","en","ni","shi","baai","motsu","hitsuyou","jouhou","○","shikashi","F","v","toki","komento","ka","ue","koto","W","tsukau","okonau","na","go","hanashi","kureru","U","nagara","yoi","H","hon","ja","koko","fun","juu","me","ooi","shiru"...</code></pre>
+            </div>
+
+            <div class="endpoint-card">
+                <h3>GET /api/de-words</h3>
+                <p>Retrieves Germany Word list.</p>
+                <p><strong>Example:</strong> <a href="https://dictx-api.vercel.app/api/de-words" target="_blank">`/api/de-words`</a></p>
+                <pre class="code-block-large"><code>{"words":["aa","aach","aachenaufenthalt","aachenbesuch","aachener","aachenreise","aachen","aachtal","aalartig","aalbestand","aalbestände","aalen","aalener","aalen","aal","aalfang","aalfischerei","aalfischer","aalförmig","aalglatt","aalähnlich","aalkasten","aalkiste","aalkorb","aalkörbe","aalkästchen","aalkästen","aalmutter","aalreuse","aalräucherei","aalspeer","aalsüppchen","aalstechen","aalstrich","aalsuppe","aaltierchen","aar","aarauer","aarau","aarburg","aare","aareabschnitt","aareabwärts","aaregletscher","aareschlaufe","aaretal","aargauer","aargauisch","aargau","aaronitisch","aaron","aartalbahn","aasartig","aasee","aaseestadt","aaseestädter","aaseeterrasse","aasfliege","aasfresser","aasgeier","aasgeruch","aasgestank","aasinsekt","aasjäger","aaskäfer","aaskrähengelege","aaskrähe","aaskrähenmännchen","aaskrähe","aas","aasvögel","aasvogel","ab","abaelard","abaelardus","abakus","abakusrechnen","abarbeiten","abarbeitungs","abartig","abartigkeit","abart","abaxial","abb.","abbacher","abbach","abbaggern","abband","abbaside","abbasidenherrschaft","abbasidenkalifat","abbasidenkalif","abbasidenzeit","abbasidisch","abbat","abbaubarkeit","abbauen","abbaufähig","abbau","abbauratenkorrigiert","abbau","abbauwürdig","abbeißen","abbeissen","abbeizen","abbeizmittel","abbekam","abbekäm","abbekommen","abbüßen","abbenrode","abbüßen","abberief","abberufen","abbestellen","abbetteln","abbezahlen","abbügeln","abböge","abbiegemöglichkeit","abbiegen","abbieger","abbiegerspur","abbiegespur","abbiegestreifen","abbiegeunfall","abbiegevorgang","abbildbeziehung","abbilddatei","abbilden","abbildgenau","abbild","abbildtheoretisch","abbildtheorie","abbildungs"...</code></pre>
+            </div>
+
+            <div class="endpoint-card">
+                <h3>GET /api/it-words</h3>
+                <p>Retrieves Italy Word list.</p>
+                <p><strong>Example:</strong> <a href="https://dictx-api.vercel.app/api/it-words" target="_blank">`/api/it-words`</a></p>
+                <pre class="code-block-large"><code>{"words":["a","ab","abaco","abacuc","abadessa","abalietà","abanese","abano","abarica","abarico","abasia","abate","abatino","abatterica","abatterico","abazia","abba","abbacchiamento","abbacchiando","abbacchiare","abbacchiata","abbacchiato","abbacchiatura","abbacchio","abbacinamento","abbacinando","abbacinare","abbacinata","abbacinato","abbadia","abbadinga","abbadingo","abbado","abbagliamento","abbagliando","abbagliante","abbagliare","abbagliata","abbagliato","abbaglio","abbaiamento","abbaiando","abbaiare","abbaiata","abbaiato","abbaino","abbaio","abballando","abballare","abballata","abballato","abbandonando","abbandonare","abbandonata","abbandonato","abbandono","abbarbagliamento","abbarbagliando","abbarbagliare","abbarbagliata","abbarbagliato","abbarbicamento","abbarbicando","abbarbicare","abbarbicata","abbarbicato","abbarcando","abbarcare","abbarcata","abbarcato","abbaruffando","abbaruffare","abbaruffato","abbasanta","abbassabile","abbassalingua","abbassamento","abbassando","abbassare","abbassata","abbassato","abbasso","abbastanza","abbateggio","abbattendo","abbattere","abbattibile","abbattifieno"...</code></pre>
+            </div>
+
+            <div class="endpoint-card">
+                <h3>GET /api/fr-words</h3>
+                <p>Retrieves French Word list.</p>
+                <p><strong>Example:</strong> <a href="https://dictx-api.vercel.app/api/fr-words" target="_blank">`/api/fr-words`</a></p>
+                <pre class="code-block-large"><code>{"words":["Aaron","abaisse","abaissement","abaisser","abandon","abandonnant","abandonne","abandonne","abandonnee","abandonnees","abandonnent","abandonner","abandonnes","abasie","abasourdi","abasourdir","abasourdissement","abat-jour","abats","abattage","abatteur","abattoir","abattre","abattu","abattus","abbatial","abbaye","abbe","abbesse","abc","abceder","abces","Abdel","abdication","abdiquer","abdomen","abdominal","abecedaire","abeille","aber","aberrant","aberration","abetir","abhorrer","Abidjan","abime","abimer","abject","abjection","abjurer","ablation","aboiement","aboli","abolir","abolition","abolitionnisme","abolitionniste","abomination","abominer","abondamment","abondance","abondant","abondante","abonne","abonnee","abonnement","abonnements","abonner","abonnes","abord","abordable","abordage","aborde","aborde","aborder","abordes","abords","aborigene","aborigenes","abortif","about","abouti","aboutir","aboutirait","aboutissement","aboutissent","aboutit","aboyer","abracadabrant","abrasif","abrasion","abrasive","abrege","abregee","abreger","abreuver","abreviation","abreviations","abri","abricot","abricotier","abrite","abrite","abriter","abroger","abrupt","abruti","absence","absent","absente","absenteisme","absents","absinthe","absolu","absolue","absolument","absolution","absolutisme","absorbe","absorber"...</code></pre>
+            </div>
+
+            </section>
+
+        <section id="status-codes" class="container">
+            <h2>Status Codes</h2>
+            <ul>
+                <li><strong>200 OK:</strong> Request successful.</li>
+                <li><strong>404 Not Found:</strong> The word was not found in the dictionary.</li>
+                <li><strong>500 Internal Server Error:</strong> Something went wrong on the server.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Dict-API by Julius Bourbon.</p>
+        </div>
+    </footer>
+</body>
+</html>
