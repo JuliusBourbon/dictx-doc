@@ -142,3 +142,57 @@ footer {
     background: #333;
     color: #fff;
 }
+
+.word-container {
+    width: 500px;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.word-box {
+    min-height: 100px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-content: center;
+}
+
+#word-text {
+    font-size: 2rem;
+    color: #333;
+    text-align: center;
+}
+
+#word-author {
+    font-size: 1rem;
+    color: #555;
+    margin-top: 15px;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 1rem;
+    color: #fff;
+    background-color: #007bff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-right: 35%;
+    margin-left: 35%;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+
+}

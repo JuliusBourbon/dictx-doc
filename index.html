@@ -18,8 +18,11 @@
             <h2>What is Dictx?</h2>
             <p>Well, it’s basically just another name for <b>“Dictionary”</b>. Since the domain name <span style="font-style: italic;">dictionary</span> was already taken and I couldn’t find anything that fit better, I decided to go with <b>Dictx instead</b>.</p>
             <p>Dictx gives you a wide collection of words from multiple languages..</p>
-            <a href="#how-to-use" class="btn primary">Get Started</a>
-            <a href="#endpoints" class="btn secondary">View Endpoints</a>
+            <div class="pagination">
+                <a href="#how-to-use" class="btn primary">Get Started</a>
+                <a href="#endpoints" class="btn primary">View Endpoints</a>
+                <a href="#example" class="btn primary">Example: Generate Random Word</a>
+            </div>
         </section>
 
         <section id="how-to-use" class="container">
@@ -81,8 +84,8 @@
                 <pre class="code-block-large"><code>{"words":["Aaron","abaisse","abaissement","abaisser","abandon","abandonnant","abandonne","abandonne","abandonnee","abandonnees","abandonnent","abandonner","abandonnes","abasie","abasourdi","abasourdir","abasourdissement","abat-jour","abats","abattage","abatteur","abattoir","abattre","abattu","abattus","abbatial","abbaye","abbe","abbesse","abc","abceder","abces","Abdel","abdication","abdiquer","abdomen","abdominal","abecedaire","abeille","aber","aberrant","aberration","abetir","abhorrer","Abidjan","abime","abimer","abject","abjection","abjurer","ablation","aboiement","aboli","abolir","abolition","abolitionnisme","abolitionniste","abomination","abominer","abondamment","abondance","abondant","abondante","abonne","abonnee","abonnement","abonnements","abonner","abonnes","abord","abordable","abordage","aborde","aborde","aborder","abordes","abords","aborigene","aborigenes","abortif","about","abouti","aboutir","aboutirait","aboutissement","aboutissent","aboutit","aboyer","abracadabrant","abrasif","abrasion","abrasive","abrege","abregee","abreger","abreuver","abreviation","abreviations","abri","abricot","abricotier","abrite","abrite","abriter","abroger","abrupt","abruti","absence","absent","absente","absenteisme","absents","absinthe","absolu","absolue","absolument","absolution","absolutisme","absorbe","absorber"...</code></pre>
             </div>
 
-            </section>
-
+        </section>
+        
         <section id="status-codes" class="container">
             <h2>Status Codes</h2>
             <ul>
@@ -91,6 +94,38 @@
                 <li><strong>500 Internal Server Error:</strong> Something went wrong on the server.</li>
             </ul>
         </section>
+
+        <section id="example" class="container">
+            <h2>Generate Random Word</h2>
+            <p>Fetching word from <a href="https://dictx-api.vercel.app/api/en-words" target="_blank" style="font-family: 'Courier New', monospace;">https://dictx-api.vercel.app/api/en-words</a></p>
+            <pre class="code-block-large">
+const wordText = document.getElementById('word-text');
+const newWord = document.getElementById('new-word-btn');
+const API_URL = 'https://dictx-api.vercel.app/api/en-words';
+async function getDictionaryWords() {
+    try {
+        const response = await fetch(API_URL);
+        if (!response.ok) {
+            throw new Error('Failed Fethcing Data');
+        }
+        const data = await response.json();
+        const wordsArray = data.words;
+        const randomIndex = Math.floor(Math.random() * wordsArray.length);
+        const randomWord = wordsArray[randomIndex];
+        wordText.textContent = randomWord;
+    } catch (error) {
+        console.error('Failed to connect: ', error)
+    }
+}
+newWord.addEventListener('click', getDictionaryWords)
+getDictionaryWords();
+            </pre>
+            <div class="word-box">
+                <p id="word-text">Loading..</p>
+                <h4 id="word-author"></h4>
+                <button id="new-word-btn">Generate new Word</button>
+            </div>
+        </section>
     </main>
 
     <footer>
@@ -98,5 +133,7 @@
             <p>&copy; 2025 Dict-API by Julius Bourbon.</p>
         </div>
     </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
